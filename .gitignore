@@ -1,0 +1,27 @@
+# Environment & secrets
+.env
+.env.local
+*.secret
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Runtime logs & generated alerts
+logs/
+outputs/spoofing_alerts.csv
+outputs/*.csv
+
+# IDE & OS
+.DS_Store
+Thumbs.db
